@@ -1,28 +1,82 @@
-<h1 align="center">Hi 👋, I'm Aryan Sunil</h1>
-<h3 align="center">💻 Passionate Python Developer | Aspiring Full-Stack Engineer | Web & GUI Applications | Computer Science Student | Always Learning One Project at a Time | Turning Ideas Into Code | Python • Web • Automation • Problem Solver in Progress ⚙️</h3>
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=aryan010506&label=Profile%20views&color=0e75b6&style=flat" alt="aryan010506" /> </p>
+# Hi, I'm Aryan Sunil 👋
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=aryan010506" alt="aryan010506" /></a> </p>
+### Data Science student building with Python, AI and the web
 
-- 🌱 I’m currently learning **backendweb development,gen ai,Advanced Python programming**
+**68 public repositories · a 30-day project challenge · always shipping**
 
-- 📫 How to reach me **aryan010506@gmail.com**
+[![Portfolio](https://img.shields.io/badge/Portfolio-aryansunilportfolio.netlify.app-0e75b6?style=for-the-badge)](https://aryansunilportfolio.netlify.app/)
+[![Resume](https://img.shields.io/badge/Resume-View%20PDF-2ea44f?style=for-the-badge)](https://aryansunilportfolio.netlify.app/Aryan%20Sunil%20Resume.pdf)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aryan-sunil-363333314/)
+[![Instagram](https://img.shields.io/badge/Instagram-@aryan__010506-e4405f?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/aryan_010506)
 
-- 👨‍💻 All of my projects are available at(https://aryansunilportfolio.netlify.app/)
-- 📄 Know about my experiences (https://aryansunilportfolio.netlify.app/Aryan%20Sunil%20Resume.pdf)
-- ⚡ Fun fact **I love chicken**
+![Profile views](https://komarev.com/ghpvc/?username=aryan010506&label=Profile%20views&color=0e75b6&style=flat)
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/aryan-sunil-363333314/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/aryan-sunil-363333314/" height="30" width="40" /></a>
-<a href="https://instagram.com/aryan_010506" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="aryan_010506" height="30" width="40" /></a>
-</p>
+</div>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://canvasjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/Hardik0307/Hardik0307/master/assets/canvasjs-charts.svg" alt="canvasjs" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nestjs.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-plain.svg" alt="nestjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> </p>
+---
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=aryan010506&show_icons=true&locale=en&layout=compact" alt="aryan010506" /></p>
+## 🚀 Featured projects
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=aryan010506&show_icons=true&locale=en" alt="aryan010506" /></p>
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [🌌 3D Solar System Explorer](https://github.com/aryan010506/solar-system) | Interactive 3D solar system with procedural planet textures, Saturn's rings, a 15,000-star galaxy background and smooth fly-to camera navigation | Three.js, JavaScript |
+| [♻️ SMART WASTE](https://github.com/aryan010506/Smart_waste_managment_system) | AI-powered waste-management platform for cities — thermal heatmaps of waste hotspots, citizen overflow reporting and Gemini-powered analysis | Python, Flask, Gemini AI |
+| [☕ Deep Brew Lite AI](https://github.com/aryan010506/Deep-Brew-Lite-AI) | Hyper-personalised AI barista that scores drink recommendations from real-time context — vibe, sweetness, caffeine — with a contextual bandit engine | Python, AI/ML |
+| [🧭 AI Resume & JD Analyzer](https://github.com/aryan010506/AI-Powered-Resume-JD-Analyzer-Recruiter-Tool-) | Ranks 50+ resumes against a job description using cosine similarity and keyword matching, with missing-skill detection and CSV/Excel export | Python, Streamlit, scikit-learn, NLP |
+| [✋ Hand Gesture Recognition](https://github.com/aryan010506/CodeClauseInternship_Gesture-Recognition-System) | Real-time webcam gesture recognition (0–5) using OpenCV and KNN — no deep-learning framework needed | Python, OpenCV, KNN |
+| [🌀 Maze Runner](https://github.com/aryan010506/maze-runner) | Pac-Man-inspired arcade game with a One Piece twist — guide Luffy through the maze and collect the treasure | Python, Pygame |
 
+> Plus a **[30-day project challenge](https://github.com/aryan010506?tab=repositories&q=Project_Challenge)** — one project a day, thirty days straight.
+
+---
+
+## 🛠️ Tech stack
+
+![Python](https://img.shields.io/badge/Python-3776ab?style=flat&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-f7df1e?style=flat&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-e34f26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572b6?style=flat&logo=css3&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-ff4b4b?style=flat&logo=streamlit&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat&logo=threedotjs&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5c3ee8?style=flat&logo=opencv&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-f7931e?style=flat&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
+![Git](https://img.shields.io/badge/Git-f05032?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+
+**Focus areas:** data science · automation · GUI & web apps · applied AI
+
+**Currently learning:** backend development, generative AI and advanced Python.
+
+---
+
+## 📊 GitHub stats
+
+<div align="center">
+
+![Aryan's GitHub stats](https://github-readme-stats.vercel.app/api?username=aryan010506&show_icons=true&theme=tokyonight&hide_border=true)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=aryan010506&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub streak](https://streak-stats.demolab.com?user=aryan010506&theme=tokyonight&hide_border=true)
+
+</div>
+
+---
+
+## 📫 Get in touch
+
+- **Email:** [aryan010506@gmail.com](mailto:aryan010506@gmail.com)
+- **Portfolio:** [aryansunilportfolio.netlify.app](https://aryansunilportfolio.netlify.app/)
+- **LinkedIn:** [Aryan Sunil](https://www.linkedin.com/in/aryan-sunil-363333314/)
+
+⚡ **Fun fact:** I love chicken.
+
+<div align="center">
+
+*Turning ideas into code, one project at a time.*
+
+</div>
