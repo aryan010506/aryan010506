@@ -71,7 +71,7 @@
 
 - **Email:** [aryan010506@gmail.com](mailto:aryan010506@gmail.com)
 - **Portfolio:** [aryansunilportfolio.netlify.app](https://aryansunilportfolio.netlify.app/)
-- **LinkedIn:** [Aryan Sunil](https://www.linkedin.com/in/aryan-sunil-363333314/)w.linkedin.com/in/aryan-sunil/)
+- **LinkedIn:** [Aryan Sunil](https://www.linkedin.com/in/aryan-sunil-363333314/)
 
 ⚡ **Fun fact:** I love chicken.
 
