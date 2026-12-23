@@ -2,13 +2,13 @@
 
 # Hi, I'm Aryan Sunil 👋
 
-### Data Science student building with Python, AI and the web
+### Associate AI/ML Engineer · Final-year BSc Data Science · Building with Python, AI and the web
 
 **68 public repositories · a 30-day project challenge · always shipping**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-aryansunilportfolio.netlify.app-0e75b6?style=for-the-badge)](https://aryansunilportfolio.netlify.app/)
-[![Resume](https://img.shields.io/badge/Resume-View%20PDF-2ea44f?style=for-the-badge)](https://aryansunilportfolio.netlify.app/Aryan%20Sunil%20Resume.pdf)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aryan-sunil-363333314/)
+[![Resume](https://img.shields.io/badge/Resume-Download%20CV-2ea44f?style=for-the-badge)](https://aryansunilportfolio.netlify.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aryan-sunil/)
 [![Instagram](https://img.shields.io/badge/Instagram-@aryan__010506-e4405f?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/aryan_010506)
 
 ![Profile views](https://komarev.com/ghpvc/?username=aryan010506&label=Profile%20views&color=0e75b6&style=flat)
@@ -71,7 +71,7 @@
 
 - **Email:** [aryan010506@gmail.com](mailto:aryan010506@gmail.com)
 - **Portfolio:** [aryansunilportfolio.netlify.app](https://aryansunilportfolio.netlify.app/)
-- **LinkedIn:** [Aryan Sunil](https://www.linkedin.com/in/aryan-sunil-363333314/)
+- **LinkedIn:** [Aryan Sunil](https://www.linkedin.com/in/aryan-sunil-363333314/)w.linkedin.com/in/aryan-sunil/)
 
 ⚡ **Fun fact:** I love chicken.
 
